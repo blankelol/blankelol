@@ -1,16 +1,20 @@
-# Hi, I'm Benjamin 👋
+# Benjamin B.
 
-Maker of software. Founder of [**WaveServ**](https://waveserv.com).
+I'm a software maker and founder of [WaveServ](https://waveserv.com). I build web products and developer tools, with a focus on TypeScript, modern web technologies, and infrastructure.
 
-## 🚀 Projects
+## Selected projects
 
-- [**blanke.lol**](https://github.com/blankelol/blanke.lol) — My portfolio, rebuilt from the ground up with Next.js 16, React 19, TypeScript, PostgreSQL, and Tailwind CSS 4.
-- [**glyph**](https://github.com/blankelol/glyph) - Glyph is a modern, developer-focused platform for creating beautiful dynamic badges for GitHub READMEs, project documentation, and websites.
-- [**svelfolio**](https://github.com/blankelol/svelfolio) - A modern, reusable portfolio template showcasing projects, writing, and interactive Svelte components.
-- [**portivo**](https://github.com/blankelol/portivo) - Portivo is a modern, flexible portfolio platform for showcasing projects, skills, experience, and personality.
+- [blanke.lol](https://blanke.lol) — My personal portfolio and website.
+- [Glyph](https://glyphbadges.dev) — A platform for creating customizable badges for GitHub READMEs, documentation, and websites.
+- [Portivo](https://portivo.vercel.app) — A flexible portfolio platform for showcasing projects, skills, and experience.
+- [Svelfolio](https://github.com/blankelol/svelfolio) — A SvelteKit portfolio template with writing and interactive components.
 
-## 📝 GitHub Organisations
+## Organizations
 
-- [**waveserv**](https://github.com/waveserv-com) - Premium game server hosting made simple. Powerful performance, reliable infrastructure and hosting built for communities.
-- [**tbgmedia**](https://github.com/tbgmedia) - TBG Media is a Germany-based creative team transforming ambitious ideas into memorable digital experiences.
-<p align="center"><img src="cat.webp" alt="" width="120"</p>
+- [WaveServ](https://github.com/waveserv-com) — Game server hosting and infrastructure.
+- [TBG Media](https://github.com/tbgmedia) — A Germany-based creative team building digital experiences.
+
+## Find me
+
+- [Website](https://blanke.lol)
+- [GitHub](https://github.com/blankelol)
